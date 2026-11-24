@@ -31,6 +31,7 @@ Harga resmi & daftar lengkap ada di [README](README.md). Tabel ini cermin ringka
 | 23 | TastyCo | BNB Chain | Daily rewards ladder + weekly quiz + quest claim | Rp 95K | [rmndkyl/tastyco-bot](https://github.com/rmndkyl/tastyco-bot) |
 | 24 | Elyon | Elyon (EVM testnet) | Testnet quest (18 task) + SIWE + auto-solve PoW & captcha SVG | Rp 80K | [rmndkyl/elyon-bot](https://github.com/rmndkyl/elyon-bot) |
 | 25 | RocX | Base Sepolia | Testnet AE farming (SIWE, PoA EIP-712 votes, vault deposit) | Rp 95K | [rmndkyl/rocx-bot](https://github.com/rmndkyl/rocx-bot) |
+| 26 | FLOP Network | FLOP (Polkadot SDK) | Agent lane: sr25519 fleet + faucet + gateway enroll (bearer key) + paid inference + Technocore DID, humanisasi per wallet | Rp 75K | [rmndkyl/flop-bot](https://github.com/rmndkyl/flop-bot) |
 
 ## Pricing
 
@@ -42,8 +43,8 @@ Harga resmi & daftar lengkap ada di [README](README.md). Tabel ini cermin ringka
 
 ## Bundle Deals
 
-- **Starter Pack**: pilih 3 script, diskon 20% dari total ketiganya (Rp 168K - Rp 360K)
-- **Pro Pack**: semua 25 script, Rp 1.785K (30% off)
+- **Starter Pack**: pilih 3 script, diskon 20% dari total ketiganya (Rp 156K - Rp 360K)
+- **Pro Pack**: semua 29 script, Rp 2.030K (30% off)
 - **VIP**: Rp 300K/bulan, semua script + update
 
 ## Contact
