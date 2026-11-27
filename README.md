@@ -35,10 +35,10 @@
 | [TastyCo Bot](https://github.com/rmndkyl/tastyco-bot) | [app.tastyco.io](https://app.tastyco.io) | Daily Rewards Ladder (500 → 50.000 UP) + Weekly Quiz auto (jawaban dari metadata) + Quest Claim (COMPLETED **dan** AVAILABLE-with-satisfied-progress), humanisasi slot per wallet | BNB Chain ($TASTY) | Rp 95.000 | $6 |
 | [Elyon Bot](https://github.com/rmndkyl/elyon-bot) | [airdrop.elyon.network](https://airdrop.elyon.network) | Testnet Quest (18 task: faucet harian, transfer, mint badge, delegate) + login SIWE + auto-solve anti-bot PoW & captcha SVG + humanisasi per wallet | Elyon (EVM testnet) | Rp 80.000 | $5 |
 | [Lucia Bot](https://github.com/rmndkyl/lucia-bot) | [airdrop.luciaprotocol.com](https://airdrop.luciaprotocol.com) | Airdrop Points Quest | EVM | Rp 65.000 | $4 |
-| [Polyester Bot](https://github.com/rmndkyl/polyester-bot) | [testnet.polyester.com](https://testnet.polyester.com) | Daily Paper Assets Claim (Ed25519 signed REST, 0 dependency) + optional paper order activity, humanisasi per akun | Polyester Chain (testnet) | Rp 80.000 | $5 |
+| [Polyester Bot](https://github.com/rmndkyl/polyester-bot) | [testnet.polyester.com](https://testnet.polyester.com) | Daily Paper Assets Claim (Ed25519 signed REST, 0 dependency) + paper activity quote-aware (BUY-first & SELL-first, auto bootstrap USDC->USDT, pair dipilih dari saldo nyata) + dump checkpoint | Polyester Chain (testnet) | Rp 80.000 | $5 |
 | [ZXOXO Bot](https://github.com/rmndkyl/zxoxo-bot) | [zxoxo.xyz](https://zxoxo.xyz) | Off-chain mining farmer: claim ZXO, beli rig (ladder 800-24.000), overclock, jump untuk misi + pantau access signal. Cookie auth, tanpa private key, humanisasi persona per wallet | ZXOXO (LayerZero testnet theme) | Rp 65.000 | $4 |
-| [Ammora Bot](https://github.com/rmndkyl/ammora-bot) | [ammora.org](https://ammora.org/waitlist?ref=lk3r72) | Points + Testnet Liquidity (GIWA/Upbit L2) | GIWA Sepolia (EVM) | Rp 65.000 | $4 |
-| [FLOP Network Bot](https://github.com/rmndkyl/flop-bot) | [flop.network](https://flop.network) | Agent lane: fleet sr25519 SS58 42 (vault AES-256-GCM) + dua lane faucet (devnet /fund 25 FLOP, testnet D10 signed claim 10 FLOP) + gateway enroll (bearer key) + paid inference + Technocore DID, humanisasi slot/persona per wallet | FLOP (Polkadot SDK) | Rp 75.000 | $5 |
+| [nilly Bot](https://github.com/rmndkyl/nilly-bot) | [testnet.nilly.fun](https://testnet.nilly.fun) | Testnet Launchpad Farming (launch/trade/graduate/claim + poin resmi API) + humanisasi anti-sybil | Base Sepolia → Zero (ZRO) | Rp 95.000 | $6 |
+| [FLOP Network Bot](https://github.com/rmndkyl/flop-bot) | [flop.network](https://flop.network) | Agent lane: fleet sr25519 SS58 42 (vault AES-256-GCM) + faucet + gateway enroll (bearer key) + inference berbayar + Technocore DID, humanisasi slot/persona per wallet | FLOP (Polkadot SDK) | Rp 75.000 | $5 |
 | [PEXEL Exchange Bot](https://github.com/rmndkyl/pexel-bot) | [pexelexchange.com](https://pexelexchange.com) | Airdrop campaign $PEX: login+TOTP (auto aal2), verifikasi email via IMAP, submit semua campaign murni HTTP tanpa browser, idempotent, humanisasi jeda/urutan/jitter | BNB Chain (BEP20) | Rp 75.000 | $5 |
 
 ## Bundle Pricing
@@ -46,7 +46,7 @@
 | Bundle | Description | Price (IDR) | Price (USD) | Savings |
 |--------|-------------|-------------|-------------|---------|
 | **Starter** | Pick any 3 scripts | from Rp 156.000 (20% off the three) | ~$11 | 20% off |
-| **Pro** | All 30 scripts | Rp 2.082.500 | ~$132 | 30% off |
+| **Pro** | All 30 scripts | Rp 2.103.500 | ~$132 | 30% off |
 | **VIP Monthly** | All scripts + updates, 1 month | Rp 300.000/bulan | ~$19/month | Best value |
 
 ## How to Purchase
