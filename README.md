@@ -40,13 +40,14 @@
 | [nilly Bot](https://github.com/rmndkyl/nilly-bot) | [testnet.nilly.fun](https://testnet.nilly.fun) | Testnet Launchpad Farming (launch/trade/graduate/claim + poin resmi API) + humanisasi anti-sybil | Base Sepolia → Zero (ZRO) | Rp 95.000 | $6 |
 | [FLOP Network Bot](https://github.com/rmndkyl/flop-bot) | [flop.network](https://flop.network) | Agent lane: fleet sr25519 SS58 42 (vault AES-256-GCM) + faucet + gateway enroll (bearer key) + inference berbayar + Technocore DID, humanisasi slot/persona per wallet | FLOP (Polkadot SDK) | Rp 75.000 | $5 |
 | [PEXEL Exchange Bot](https://github.com/rmndkyl/pexel-bot) | [pexelexchange.com](https://pexelexchange.com) | Airdrop campaign $PEX: login+TOTP (auto aal2), verifikasi email via IMAP, submit semua campaign murni HTTP tanpa browser, idempotent, humanisasi jeda/urutan/jitter | BNB Chain (BEP20) | Rp 75.000 | $5 |
+| [Ostia Bot](https://github.com/rmndkyl/ostia-bot) | [ostia.testnet.romeprotocol.xyz](https://ostia.testnet.romeprotocol.xyz) | Testnet EVM ZK (Rome Protocol, Canton): Ostia Pass NFT + Items + wrap + swap router resmi. Sniper faucet tembus pagePass (cData Turnstile + cookie sesi + proxy per wallet, 3/3 attempt pertama). Bonus: sebar ETH Sepolia + bridge AggLayer jadi WETH, lalu WETH→WtROME→withdraw jadi gas | Ostia TestNet (770101) | Rp 80.000 | $5 |
 
 ## Bundle Pricing
 
 | Bundle | Description | Price (IDR) | Price (USD) | Savings |
 |--------|-------------|-------------|-------------|---------|
 | **Starter** | Pick any 3 scripts | from Rp 156.000 (20% off the three) | ~$11 | 20% off |
-| **Pro** | All 30 scripts | Rp 2.103.500 | ~$132 | 30% off |
+| **Pro** | All 31 scripts | Rp 2.159.500 | ~$136 | 30% off |
 | **VIP Monthly** | All scripts + updates, 1 month | Rp 300.000/bulan | ~$19/month | Best value |
 
 ## How to Purchase
