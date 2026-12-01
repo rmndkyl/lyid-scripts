@@ -32,6 +32,12 @@ Harga resmi & daftar lengkap ada di [README](README.md). Tabel ini cermin ringka
 | 24 | Elyon | Elyon (EVM testnet) | Testnet quest (18 task) + SIWE + auto-solve PoW & captcha SVG | Rp 80K | [rmndkyl/elyon-bot](https://github.com/rmndkyl/elyon-bot) |
 | 25 | RocX | Base Sepolia | Testnet AE farming (SIWE, PoA EIP-712 votes, vault deposit) | Rp 95K | [rmndkyl/rocx-bot](https://github.com/rmndkyl/rocx-bot) |
 | 26 | FLOP Network | FLOP (Polkadot SDK) | Agent lane: sr25519 fleet + dua lane faucet (devnet /fund, testnet D10 signed claim) + gateway enroll (bearer key) + paid inference + Technocore DID, humanisasi per wallet | Rp 75K | [rmndkyl/flop-bot](https://github.com/rmndkyl/flop-bot) |
+| 27 | Lucia Bot | EVM | Airdrop Points Quest | Rp 65K | [rmndkyl/lucia-bot](https://github.com/rmndkyl/lucia-bot) |
+| 28 | Polyester Bot | Base Sepolia | Daily paper claim + quote-aware activity (Ed25519) | Rp 80K | [rmndkyl/polyester-bot](https://github.com/rmndkyl/polyester-bot) |
+| 29 | ZXOXO Bot | Multi-chain | Season 2 PoW miner + claim ZXO + jump rig antar chain | Rp 65K | [rmndkyl/zxoxo-bot](https://github.com/rmndkyl/zxoxo-bot) |
+| 30 | nilly Bot | Base Sepolia → Zero | Testnet launchpad farming + anti-sybil | Rp 95K | [rmndkyl/nilly-bot](https://github.com/rmndkyl/nilly-bot) |
+| 31 | PEXEL Exchange Bot | BNB Chain | Airdrop campaign: login+TOTP, email IMAP, murni HTTP | Rp 75K | [rmndkyl/pexel-bot](https://github.com/rmndkyl/pexel-bot) |
+| 32 | Ostia (Rome Protocol) | Ostia TestNet (770101) | Testnet EVM ZK: Pass NFT + Items + wrap + swap, sniper faucet pagePass | Rp 80K | [rmndkyl/ostia-bot](https://github.com/rmndkyl/ostia-bot) |
 
 ## Pricing
 
@@ -44,7 +50,7 @@ Harga resmi & daftar lengkap ada di [README](README.md). Tabel ini cermin ringka
 ## Bundle Deals
 
 - **Starter Pack**: pilih 3 script, diskon 20% dari total ketiganya (Rp 156K - Rp 360K)
-- **Pro Pack**: semua 29 script, Rp 2.030K (30% off)
+- **Pro Pack**: semua 32 script, Rp 2.159K (30% off)
 - **VIP**: Rp 300K/bulan, semua script + update
 
 ## Contact
