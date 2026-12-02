@@ -38,6 +38,7 @@ Harga resmi & daftar lengkap ada di [README](README.md). Tabel ini cermin ringka
 | 30 | nilly Bot | Base Sepolia → Zero | Testnet launchpad farming + anti-sybil | Rp 45K | [rmndkyl/nilly-bot](https://github.com/rmndkyl/nilly-bot) |
 | 31 | PEXEL Exchange Bot | BNB Chain | Airdrop campaign: login+TOTP, email IMAP, murni HTTP | Rp 40K | [rmndkyl/pexel-bot](https://github.com/rmndkyl/pexel-bot) |
 | 32 | Ostia (Rome Protocol) | Ostia TestNet (770101) | Testnet EVM ZK: Pass NFT + Items + wrap + swap, sniper faucet pagePass | Rp 30K | [rmndkyl/ostia-bot](https://github.com/rmndkyl/ostia-bot) |
+| 33 | Q Lounge Bot | BNB Smart Chain (MQP) | Daily points: check-in + klaim seluruh post komunitas | Rp 30K | [rmndkyl/qlounge-bot](https://github.com/rmndkyl/qlounge-bot) |
 
 ## Pricing
 
@@ -50,7 +51,7 @@ Harga resmi & daftar lengkap ada di [README](README.md). Tabel ini cermin ringka
 ## Bundle Deals
 
 - **Starter Pack**: pilih 3 script, diskon 20% dari total ketiganya (Rp 72K)
-- **Pro Pack**: semua 37 script, Rp 1.008K (30% off)
+- **Pro Pack**: semua 32 script, Rp 1.046K (30% off)
 - **VIP**: Rp 195K/bulan, semua script + update
 
 ## Contact
