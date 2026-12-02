@@ -41,13 +41,14 @@
 | [FLOP Network Bot](https://github.com/rmndkyl/flop-bot) | [flop.network](https://flop.network) | Agent lane: fleet sr25519 SS58 42 (vault AES-256-GCM) + faucet + gateway enroll (bearer key) + inference berbayar + Technocore DID, humanisasi slot/persona per wallet | FLOP (Polkadot SDK) | Rp 40.000 | $5 |
 | [PEXEL Exchange Bot](https://github.com/rmndkyl/pexel-bot) | [pexelexchange.com](https://pexelexchange.com) | Airdrop campaign $PEX: login+TOTP (auto aal2), verifikasi email via IMAP, submit semua campaign murni HTTP tanpa browser, idempotent, humanisasi jeda/urutan/jitter | BNB Chain (BEP20) | Rp 40.000 | $5 |
 | [Ostia Bot](https://github.com/rmndkyl/ostia-bot) | [ostia.testnet.romeprotocol.xyz](https://ostia.testnet.romeprotocol.xyz) | Testnet EVM ZK (Rome Protocol, Canton): Ostia Pass NFT + Items + wrap + swap router resmi. Sniper faucet tembus pagePass (cData Turnstile + cookie sesi + proxy per wallet, 3/3 attempt pertama). Bonus: sebar ETH Sepolia + bridge AggLayer jadi WETH, lalu WETH→WtROME→withdraw jadi gas | Ostia TestNet (770101) | Rp 30.000 | $5 |
+| [Q Lounge Bot](https://github.com/rmndkyl/qlounge-bot) | [qlounge.io](https://qlounge.io) | Daily points farming (MQP → $MQX): check-in absensi + klaim semua post komunitas (+5 MQP/post, sekali per akun). Run pertama `--backfill` terukur 35 post = +175 MQP. Login email/password + refresh token auto-renew, saldo total/available/locked dipisah. Pendaftaran akun lewat app Android (tidak ada web), bot lanjut headless | BNB Smart Chain (BEP-20, MQX) | Rp 30.000 | $5 |
 
 ## Bundle Pricing
 
 | Bundle | Description | Price (IDR) | Price (USD) | Savings |
 |--------|-------------|-------------|-------------|---------|
 | **Starter** | Pick any 3 scripts | from Rp 72.000 (20% off the three) | ~$4 | 20% off |
-| **Pro** | All 37 scripts | Rp 1.008.000 | ~$63 | 30% off |
+| **Pro** | All 32 scripts | Rp 1.046.000 | ~$65 | 30% off |
 | **VIP Monthly** | All scripts + updates. 1 month | Rp 195.000/bulan | ~$12/month | Best value |
 
 ## How to Purchase
